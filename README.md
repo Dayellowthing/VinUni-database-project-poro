@@ -1,4 +1,4 @@
-# 🏆 LoL Worlds Esports Operations & Analytics System (2024–2026)
+# LoL Worlds Esports Operations & Analytics System (2024–2026)
 
 **Course:** COMP3030 – Databases and Database Systems (Fall 2026)  
 **Institution:** VinUniversity  
