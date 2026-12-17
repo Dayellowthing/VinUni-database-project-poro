@@ -2,7 +2,7 @@
 
 **Course:** COMP3030 – Databases and Database Systems (Fall 2026)  
 **Institution:** VinUniversity  
-**Repository Naming Convention:** `VinUni-database-project-worldsdb`  
+**Repository Naming Convention:** `VinUni-database-project-poro`  
 
 ---
 
@@ -98,7 +98,7 @@ Competitive esports tournaments generate complex, interrelated relational data s
 ## 🚀 Planned Repository Structure
 
 ```text
-VinUni-database-project-worldsdb/
+VinUni-database-project-poro/
 ├── database/
 │   ├── 01_schema_ddl.sql          # Tables, constraints, indexes, and partitioning
 │   ├── 02_views_procs_triggers.sql# Views, stored procedures, and audit triggers
