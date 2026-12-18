@@ -121,7 +121,7 @@ To stay realistic within our two-week development window, we define clear priori
 
 - **Database:** MySQL 8.0+ (MySQL Workbench & CLI)
 - **Backend:** Python 3.11+ with Flask and `mysql-connector-python` (prepared statements, `bcrypt` / `werkzeug.security` password hashing)
-- **Frontend:** HTML5, CSS3, Vanilla JavaScript, and Chart.js (interactive filters, tier lists, synergy tables, and trend charts)
+- **Frontend:** HTML5, Vanilla JavaScript, and Chart.js (interactive filters, tier lists, synergy tables, and trend charts)
 - **Data Source:** Worlds 2024–2026 match and player telemetry datasets (Oracle's Elixir / Riot Data Dragon) + Python script for synthetic performance benchmark data
 - **Version Control & Modeling:** Git & GitHub, MySQL Workbench / dbdiagram.io (ERD modeling)
 
@@ -133,7 +133,7 @@ To stay realistic within our two-week development window, we define clear priori
 | :--- | :--- | :--- | :--- |
 | Do Phuong Linh | V202502939 | @plinh123 | Project Lead & Database Architect — ERD design, 3NF normalization, DDL scripts, indexing & partitioning, `EXPLAIN` benchmarks, and final report/slides coordination. |
 | Nguyen Ha My | V202502445 | @Moriarty2011 | Database Logic & Analytics Engineer — Stored procedures (`sp_record_game_result`), draft/roster/audit triggers, analytical views (synergy, counter-picks, meta trends), MySQL RBAC, and Worlds 2024–2026 data seeding. |
-| Le Cong Duy | V202502713 | @Dayellowthing | Full-Stack Web Developer & QA — Flask REST API with prepared statements and admin auth, HTML/CSS/JS + Chart.js dashboard (CRUD + multi-filter analytics UI), and end-to-end integration testing. |
+| Le Cong Duy | V202502713 | @Dayellowthing | Full-Stack Web Developer & QA — Flask REST API with prepared statements and admin auth, HTML/JS + Chart.js dashboard (CRUD + multi-filter analytics UI), and end-to-end integration testing. |
 
 All three members collaborate on schema review, test case verification, final documentation, and presentation prep.
 
@@ -169,7 +169,7 @@ VinUni-database-project-poro/
 │   └── 06_benchmark_seed.py        # Synthetic 100k+ row generator for performance testing
 ├── app/
 │   ├── backend/                    # Flask API, prepared MySQL queries, bcrypt admin auth
-│   └── frontend/                   # HTML/CSS/JS CRUD admin panel & Chart.js analytics dashboard
+│   └── frontend/                   # HTML/JS CRUD admin panel & Chart.js analytics dashboard
 ├── docs/
 │   ├── ERD_diagram.png             # Conceptual & physical Entity-Relationship Diagram
 │   └── Final_Report.pdf            # Complete COMP3030 project report
