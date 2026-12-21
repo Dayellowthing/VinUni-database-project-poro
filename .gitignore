@@ -1,0 +1,8 @@
+# Raw datasets & local secrets
+data/raw/
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
