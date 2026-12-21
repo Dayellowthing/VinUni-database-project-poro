@@ -160,7 +160,13 @@ To avoid bottlenecking implementation right before the deadline, design, databas
 
 ```text
 VinUni-database-project-poro/
+├── data/
+│   ├── raw/                        # Git-ignored: full 2024–2026 Oracle's Elixir CSVs
+│   └── processed/
+│       └── worlds_2024_2026.csv    # Filtered Worlds 2024–2026 dataset (288 games, 3,456 rows)
 ├── database/
+│   ├── etl/
+│   │   └── filter_worlds.py        # Filters WLDs by official Worlds patch & merges raw CSVs
 │   ├── 01_schema_ddl.sql           # Tables, 3NF constraints, composite indexes, Audit_Log partitioning
 │   ├── 02_views_procs_triggers.sql # Views (stats, synergy, matchups, meta), sp_record_game_result, triggers
 │   ├── 03_security_rbac.sql        # MySQL roles (worlds_admin, public_viewer) and least-privilege grants
@@ -169,9 +175,12 @@ VinUni-database-project-poro/
 │   └── 06_benchmark_seed.py        # Synthetic 100k+ row generator for performance testing
 ├── app/
 │   ├── backend/                    # Flask API, prepared MySQL queries, bcrypt admin auth
-│   └── frontend/                   # HTML/JS CRUD admin panel & Chart.js analytics dashboard
+│   └── frontend/                   # HTML/CSS/JS CRUD admin panel & Chart.js analytics dashboard
 ├── docs/
 │   ├── ERD_diagram.png             # Conceptual & physical Entity-Relationship Diagram
 │   └── Final_Report.pdf            # Complete COMP3030 project report
+├── .env.example                    # Template for DB credentials (never commit .env)
+├── .gitignore                      # Ignores data/raw/, .env, and Python cache files
+├── requirements.txt                # Pinned Python dependencies
 └── README.md
 ```
